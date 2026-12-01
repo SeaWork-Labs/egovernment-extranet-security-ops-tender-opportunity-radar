@@ -1,0 +1,19 @@
+display_name: "电子政务外网安全运维招投标商机雷达"
+display_name_en: "E-Government Extranet Security Operations Tender Radar"
+short_description: "发现电子政务外网安全运维采购商机，核验网络域与运维范围、服务级别、驻场资质、商务口径与验收考核要求"
+description: "查询以电子政务外网安全运维（安全监测、巡检值守、漏洞管理、加固整改、应急处置与态势研判）为标的的招标公告、中标结果、采购意向与变更澄清，覆盖安全运维服务、安全运营与态势感知平台、运维管理系统、配套设备维保与许可订阅。按类别、地区、时间、金额、采购人和企业筛选，输出清单、链接与核验状态；默认全国近30天第1页，分析默认近6个月采样。区分运维服务、平台系统、配套维保与订阅、总包运维分项四类形态；公告仅写「政务外网运维」「安全运维」而未披露是电子政务外网安全运维还是网络运维与线路租赁、设备采购、政务云与政务应用、其他网络域运维或独立安全测评的，标「运维标的待核验」并列候选。网络域与运维范围、服务级别、响应时限、驻场资质、平台功能、部署与信创适配、商务口径、验收与资质以公告原文为准，不预设节点与设备清单，不评价防护成效，不代为选型或投标。排除政务外网新建与线路带宽、路由器交换机与机房工程、政务云与城市大脑、政务应用开发、政务内网与其他专网运维、通用 IT 与桌面运维、防护产品独立采购、等保密评渗透测试、临时保障与应急演练、动环安防与课题咨询。"
+default_prompt: "使用 $egovernment-extranet-security-ops-tender-opportunity-radar 查找电子政务外网安全运维采购商机，并依据公告核验网络域与运维范围、服务内容与级别、驻场资质、商务口径及验收考核要求。"
+examples_zh:
+  - "查全国近30天电子政务外网安全运维服务的招标公告，先看第1页。"
+  - "核验这份政务外网安全运维项目是否写明网络域与运维范围、服务内容与响应时限、驻场与资质、平台功能、商务口径及验收考核要求。"
+  - "分析近6个月政务外网安全运维公告的地区分布，区分安全运维服务、安全运营平台、配套维保与许可订阅、总包中的运维分项，说明样本范围与限制。"
+examples_en:
+  - "Find e-government extranet security operations tenders nationwide from the last 30 days and show the first page."
+  - "Verify whether this government extranet security operations tender states the network domain and scope, services and response times, on-site staffing, platform functions, commercial terms and acceptance criteria."
+  - "Analyze the regional distribution of government extranet security operations notices over the last six months, separating services, platforms, maintenance and contract items, and state the sample limits."
+interface:
+  display_name: "电子政务外网安全运维招投标商机雷达"
+  short_description: "发现电子政务外网安全运维采购商机，核验网络域与运维范围、服务级别、驻场资质、商务口径与验收考核要求"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $egovernment-extranet-security-ops-tender-opportunity-radar 查找并核验电子政务外网安全运维采购商机。"
